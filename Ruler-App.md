@@ -1,4 +1,4 @@
-# Ruler Web
+# Ruler App
 
 ## 1. Descripción
 
