@@ -1,4 +1,4 @@
-Bienvenido a la documentación de **IM OpenCV Project**, una aplicación desarrollada en Python y OpenCV para detectar y analizar documentos en formato A4 a partir de imágenes.
+Bienvenido a la documentación de **IM OpenCV Project**, una aplicación desarrollada en Python y OpenCV para medir y escalar objetos depositados sobre un folio A4.
 
 El proyecto dispone de dos ramas principales, cada una con un enfoque diferente:
 
